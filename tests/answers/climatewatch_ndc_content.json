@@ -1,0 +1,30 @@
+{
+ "data": [
+  {
+   "id": 253808585,
+   "source": "Climate Watch",
+   "iso_code3": "USA",
+   "country": "United States",
+   "global_category": "Overview",
+   "overview_category": "Overall Comparison with Previous NDC",
+   "sector": null,
+   "subsector": null,
+   "indicator_id": "ndce_revised",
+   "indicator_name": "Revised from previous submission",
+   "value": "No previous submission available"
+  },
+  {
+   "id": 253808772,
+   "source": "Climate Watch",
+   "iso_code3": "USA",
+   "country": "United States",
+   "global_category": "Overview",
+   "overview_category": "Overall Comparison with Previous NDC",
+   "sector": null,
+   "subsector": null,
+   "indicator_id": "ndce_revised",
+   "indicator_name": "Revised from previous submission",
+   "value": "No revision compared with previous version"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+name: climatewatch
+title: "Climate Watch"
+description: >
+  The historical greenhouse gas emissions of countries and the content of their climate pledges, from Climate Watch of
+  the World Resources Institute.
+version: 0.0.1
+logo:
+  light_theme: logo/light.svg
+  dark_theme: logo/dark.svg
+  monochrome: logo/monochrome.svg
+
+functions:
+  - name: climatewatch_historical_emissions
+    kind: table
+    description: "Historical greenhouse gas emissions by country, sector and gas."
+    parameters:
+      - name: country
+        type: varchar
+        optional: true
+
+  - name: climatewatch_ndc_content
+    kind: table
+    description: "National climate pledges (NDCs): content by indicator."
+    parameters:
+      - name: iso_code3
+        type: varchar
+
+examples:
+  - title: "Historical greenhouse gas emissions by country, sector and g"
+    description: The first 10 rows.
+    function: climatewatch_historical_emissions
+    statements:
+      - |
+        SELECT *
+        FROM climatewatch_historical_emissions(country => 'USA')
+        LIMIT 10
+  - title: "National climate pledges (NDCs): content by indicator"
+    description: The first 10 rows.
+    function: climatewatch_ndc_content
+    statements:
+      - |
+        SELECT *
+        FROM climatewatch_ndc_content('USA')
+        LIMIT 10

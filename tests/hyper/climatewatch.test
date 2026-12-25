@@ -1,0 +1,10 @@
+# Hyper knows the columns of every function. No row is asked for, so no request is sent
+query N
+SELECT count(*) FROM (SELECT * FROM climatewatch_historical_emissions(country => 'USA') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM climatewatch_ndc_content('USA') LIMIT 0)
+----
+0

@@ -1,0 +1,298 @@
+{
+ "data": [
+  {
+   "id": 1295817,
+   "iso_code3": "USA",
+   "country": "United States",
+   "data_source": "Climate Watch",
+   "sector": "Agriculture",
+   "gas": "All GHG",
+   "unit": "MtCO₂e",
+   "emissions": [
+    {
+     "year": 1990,
+     "value": 362.3
+    },
+    {
+     "year": 1991,
+     "value": 359.15
+    },
+    {
+     "year": 1992,
+     "value": 366.39
+    },
+    {
+     "year": 1993,
+     "value": 367.48
+    },
+    {
+     "year": 1994,
+     "value": 377.38
+    },
+    {
+     "year": 1995,
+     "value": 375.95
+    },
+    {
+     "year": 1996,
+     "value": 379.73
+    },
+    {
+     "year": 1997,
+     "value": 378.3
+    },
+    {
+     "year": 1998,
+     "value": 376.57
+    },
+    {
+     "year": 1999,
+     "value": 374.17
+    },
+    {
+     "year": 2000,
+     "value": 368.32
+    },
+    {
+     "year": 2001,
+     "value": 366.24
+    },
+    {
+     "year": 2002,
+     "value": 365.67
+    },
+    {
+     "year": 2003,
+     "value": 371.34
+    },
+    {
+     "year": 2004,
+     "value": 370.92
+    },
+    {
+     "year": 2005,
+     "value": 370.18
+    },
+    {
+     "year": 2006,
+     "value": 375.63
+    },
+    {
+     "year": 2007,
+     "value": 375.96
+    },
+    {
+     "year": 2008,
+     "value": 372.22
+    },
+    {
+     "year": 2009,
+     "value": 372.73
+    },
+    {
+     "year": 2010,
+     "value": 374.85
+    },
+    {
+     "year": 2011,
+     "value": 372.56
+    },
+    {
+     "year": 2012,
+     "value": 368.08
+    },
+    {
+     "year": 2013,
+     "value": 365.66
+    },
+    {
+     "year": 2014,
+     "value": 365.13
+    },
+    {
+     "year": 2015,
+     "value": 365.71
+    },
+    {
+     "year": 2016,
+     "value": 376.31
+    },
+    {
+     "year": 2017,
+     "value": 375.18
+    },
+    {
+     "year": 2018,
+     "value": 381.18
+    },
+    {
+     "year": 2019,
+     "value": 378.0
+    },
+    {
+     "year": 2020,
+     "value": 380.84
+    },
+    {
+     "year": 2021,
+     "value": 376.83
+    },
+    {
+     "year": 2022,
+     "value": 368.03
+    },
+    {
+     "year": 2023,
+     "value": 366.83
+    }
+   ]
+  },
+  {
+   "id": 1295818,
+   "iso_code3": "USA",
+   "country": "United States",
+   "data_source": "Climate Watch",
+   "sector": "Agriculture",
+   "gas": "CH4",
+   "unit": "MtCO₂e",
+   "emissions": [
+    {
+     "year": 1990,
+     "value": 220.59
+    },
+    {
+     "year": 1991,
+     "value": 221.32
+    },
+    {
+     "year": 1992,
+     "value": 224.35
+    },
+    {
+     "year": 1993,
+     "value": 224.78
+    },
+    {
+     "year": 1994,
+     "value": 229.99
+    },
+    {
+     "year": 1995,
+     "value": 230.82
+    },
+    {
+     "year": 1996,
+     "value": 230.14
+    },
+    {
+     "year": 1997,
+     "value": 229.21
+    },
+    {
+     "year": 1998,
+     "value": 227.14
+    },
+    {
+     "year": 1999,
+     "value": 226.11
+    },
+    {
+     "year": 2000,
+     "value": 223.06
+    },
+    {
+     "year": 2001,
+     "value": 222.2
+    },
+    {
+     "year": 2002,
+     "value": 221.6
+    },
+    {
+     "year": 2003,
+     "value": 220.55
+    },
+    {
+     "year": 2004,
+     "value": 221.14
+    },
+    {
+     "year": 2005,
+     "value": 222.4
+    },
+    {
+     "year": 2006,
+     "value": 222.73
+    },
+    {
+     "year": 2007,
+     "value": 223.49
+    },
+    {
+     "year": 2008,
+     "value": 225.24
+    },
+    {
+     "year": 2009,
+     "value": 222.11
+    },
+    {
+     "year": 2010,
+     "value": 222.59
+    },
+    {
+     "year": 2011,
+     "value": 218.05
+    },
+    {
+     "year": 2012,
+     "value": 215.44
+    },
+    {
+     "year": 2013,
+     "value": 211.85
+    },
+    {
+     "year": 2014,
+     "value": 212.29
+    },
+    {
+     "year": 2015,
+     "value": 212.51
+    },
+    {
+     "year": 2016,
+     "value": 219.48
+    },
+    {
+     "year": 2017,
+     "value": 220.13
+    },
+    {
+     "year": 2018,
+     "value": 224.02
+    },
+    {
+     "year": 2019,
+     "value": 223.53
+    },
+    {
+     "year": 2020,
+     "value": 224.11
+    },
+    {
+     "year": 2021,
+     "value": 220.88
+    },
+    {
+     "year": 2022,
+     "value": 216.51
+    },
+    {
+     "year": 2023,
+     "value": 214.9
+    }
+   ]
+  }
+ ]
+}
