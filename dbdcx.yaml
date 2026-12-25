@@ -3,7 +3,7 @@ title: "Climate Watch"
 description: >
   The historical greenhouse gas emissions of countries and the content of their climate pledges, from Climate Watch of
   the World Resources Institute.
-version: 0.0.1
+version: 0.0.2
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
