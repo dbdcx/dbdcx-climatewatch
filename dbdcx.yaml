@@ -17,6 +17,9 @@ functions:
       - name: country
         type: varchar
         optional: true
+        description: >
+          The ISO 3166 alpha-3 code of the country, e.g. USA. Without it, every country, which takes about 24
+          requests.
 
   - name: climatewatch_ndc_content
     kind: table
@@ -24,6 +27,7 @@ functions:
     parameters:
       - name: iso_code3
         type: varchar
+        description: The ISO 3166 alpha-3 code of the country, e.g. USA.
 
 examples:
   - title: "Historical greenhouse gas emissions by country, sector and g"
