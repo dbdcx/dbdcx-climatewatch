@@ -54,7 +54,7 @@ async fn read<S: Source>(call: &Buffer, worker: &mut Worker) -> Result<Vec<u8>, 
         pages.count(records.len() as u64);
         rows += records.len();
         for part in records.chunks(OUTPUT_ROWS) {
-            worker.emit_rows(&value::rows(part, S::COLUMNS)?).await?;
+            worker.yield_rows(&value::rows(part, S::COLUMNS)?).await?;
             worker.progress(part.len() as u64);
         }
     }
