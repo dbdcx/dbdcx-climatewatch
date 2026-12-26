@@ -21,7 +21,6 @@ impl Source for HistoricalEmissions {
         ("unit", Type::Varchar),
         ("emissions", Type::Json),
     ];
-    const RECORDS: &'static [&'static str] = &["data"];
 
     fn url(call: &Metadata) -> Result<Url, Error> {
         Ok(
@@ -49,7 +48,6 @@ impl Source for NdcContent {
         ("indicator_name", Type::Varchar),
         ("value", Type::Varchar),
     ];
-    const RECORDS: &'static [&'static str] = &["data"];
 
     fn url(call: &Metadata) -> Result<Url, Error> {
         Ok(Url::new("https://www.climatewatchdata.org/api/v1/data/ndc_content")
